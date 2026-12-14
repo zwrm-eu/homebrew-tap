@@ -1,20 +1,20 @@
 class Zwrm < Formula
   desc "CLI for deploying and managing microVMs on ZWRM"
   homepage "https://github.com/zwrm-eu/zwrm"
-  version "0.43.5"
+  version "0.43.6"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://releases.zwrm.eu/zwrmd/v0.43.5/zwrm-darwin-arm64"
-      sha256 "cca78c482e754e21e068c8fe1c476e27eb6c765b171568eb8aa6457f1288cdc8"
+      url "https://releases.zwrm.eu/zwrmd/v0.43.6/zwrm-darwin-arm64"
+      sha256 "f53365e6778893a253838ddbc3abd9874bad33f3bd156eb988df1d291af7a056"
 
       def install
         bin.install "zwrm-darwin-arm64" => "zwrm"
       end
     elsif Hardware::CPU.intel?
-      url "https://releases.zwrm.eu/zwrmd/v0.43.5/zwrm-darwin-amd64"
-      sha256 "a0f80e877db41c1369f6aa0ec2db8fd48e39edac96472415b214df0b3ab5ddec"
+      url "https://releases.zwrm.eu/zwrmd/v0.43.6/zwrm-darwin-amd64"
+      sha256 "61e3cf795d4c69a8e82c647fe216481f386012962b56b32020951fc669e96f2f"
 
       def install
         bin.install "zwrm-darwin-amd64" => "zwrm"
@@ -24,15 +24,15 @@ class Zwrm < Formula
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://releases.zwrm.eu/zwrmd/v0.43.5/zwrm-linux-arm64"
-      sha256 "bb596a7ee8836bc1dc2bd528b2c99b462229a500f4960f09ff0f667d2214b28e"
+      url "https://releases.zwrm.eu/zwrmd/v0.43.6/zwrm-linux-arm64"
+      sha256 "1b8b03513087a2827ad33c294b4eb18ce816663737114a731247046a2de8cdc7"
 
       def install
         bin.install "zwrm-linux-arm64" => "zwrm"
       end
     elsif Hardware::CPU.intel?
-      url "https://releases.zwrm.eu/zwrmd/v0.43.5/zwrm-linux-amd64"
-      sha256 "d5e17f1495fe5153fb650014132cf2f8970f50aa0fe205802c4be1cb4c730e6e"
+      url "https://releases.zwrm.eu/zwrmd/v0.43.6/zwrm-linux-amd64"
+      sha256 "427f59c61e3b7a27a17a0a27ebb1ced73581904e7c29f413f64a11734e155468"
 
       def install
         bin.install "zwrm-linux-amd64" => "zwrm"
